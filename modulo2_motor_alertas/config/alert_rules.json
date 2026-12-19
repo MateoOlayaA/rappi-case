@@ -1,0 +1,272 @@
+{
+    "critical_hours": [
+        [
+            12,
+            14
+        ],
+        [
+            19,
+            21
+        ]
+    ],
+    "time_periods": {
+        "midday": [12, 14],
+        "night": [19, 21]
+    },
+    "rain_rules": {
+        "minimun_threshold_mm_h": 0.1,
+        "levels": [
+            {
+                "min": 0.1,
+                "max": 2.49,
+                "priority": "PREVENTIVE"
+            },
+            {
+                "min": 2.5,
+                "max": 7.5,
+                "priority": "HIGH_ATTENTION"
+            },
+            {
+                "min": 7.6,
+                "max": 50.0,
+                "priority": "HIGH"
+            }
+        ],
+        "high_sensitivity_zones": [
+            "Santiago",
+            "Carretera Nacional"
+        ],
+        "sensitivity_override": {
+            "minimum_rain_mm_h": 2.5,
+            "priority": "HIGH"
+        }
+    },
+    "earnings_targets_saturation": {
+        "Apodaca Centro": {
+            "rain": {
+                "current": 55.20,
+                "increment": 14.85,
+                "recommended": 70.05
+            },
+            "no_rain": {
+                "current": 53.10,
+                "increment": 0.90,
+                "recommended": 54.00
+            }
+        },
+        "Carretera Nacional": {
+            "rain": {
+                "current": 56.50,
+                "increment": 16.50,
+                "recommended": 73.00
+            },
+            "no_rain": {
+                "current": 52.60,
+                "increment": 5.60,
+                "recommended": 58.20
+            }
+        },
+        "Centro": {
+            "rain": {
+                "current": 55.10,
+                "increment": 5.80,
+                "recommended": 60.90
+            },
+            "no_rain": {
+                "current": 51.95,
+                "increment": 4.25,
+                "recommended": 56.20
+            }
+        },
+        "Cumbres Poniente": {
+            "rain": {
+                "current": 55.35,
+                "increment": 27.25,
+                "recommended": 82.60
+            },
+            "no_rain": {
+                "current": 53.50,
+                "increment": 2.10,
+                "recommended": 55.60
+            }
+        },
+        "Escobedo": {
+            "rain": {
+                "current": 56.30,
+                "increment": 17.20,
+                "recommended": 73.50
+            },
+            "no_rain": {
+                "current": 52.75,
+                "increment": 1.75,
+                "recommended": 54.50
+            }
+        },
+        "Independencia": {
+            "rain": {
+                "current": 55.90,
+                "increment": 2.50,
+                "recommended": 58.40
+            },
+            "no_rain": {
+                "current": 52.10,
+                "increment": 3.65,
+                "recommended": 55.75
+            }
+        },
+        "La Fe": {
+            "rain": {
+                "current": 58.00,
+                "increment": 8.10,
+                "recommended": 66.10
+            },
+            "no_rain": {
+                "current": 53.40,
+                "increment": 1.40,
+                "recommended": 54.80
+            }
+        },
+        "MTY_Apodaca_Huinalá": {
+            "rain": {
+                "current": 54.30,
+                "increment": 11.45,
+                "recommended": 65.75
+            },
+            "no_rain": {
+                "current": 51.45,
+                "increment": 16.15,
+                "recommended": 67.60
+            }
+        },
+        "MTY_Guadalupe": {
+            "rain": {
+                "current": 56.95,
+                "increment": 7.40,
+                "recommended": 64.35
+            },
+            "no_rain": {
+                "current": 53.40,
+                "increment": 2.85,
+                "recommended": 56.25
+            }
+        },
+        "Mitras Centro": {
+            "rain": {
+                "current": 57.25,
+                "increment": 8.95,
+                "recommended": 66.20
+            },
+            "no_rain": {
+                "current": 51.90,
+                "increment": 3.90,
+                "recommended": 55.80
+            }
+        },
+        "San Nicolás": {
+            "rain": {
+                "current": 53.30,
+                "increment": 7.10,
+                "recommended": 60.40
+            },
+            "no_rain": {
+                "current": 52.25,
+                "increment": 4.95,
+                "recommended": 57.20
+            }
+        },
+        "San Pedro": {
+            "rain": {
+                "current": 55.70,
+                "increment": 2.60,
+                "recommended": 58.30
+            },
+            "no_rain": {
+                "current": 52.10,
+                "increment": 3.90,
+                "recommended": 56.00
+            }
+        },
+        "Santa Catarina": {
+            "rain": {
+                "current": 57.50,
+                "increment": 0.00,
+                "recommended": 55.45
+            },
+            "no_rain": {
+                "current": 53.10,
+                "increment": 1.00,
+                "recommended": 54.10
+            }
+        },
+        "Santiago": {
+            "rain": {
+                "current": 55.40,
+                "increment": 15.20,
+                "recommended": 70.60
+            },
+            "no_rain": {
+                "current": 51.70,
+                "increment": 15.30,
+                "recommended": 67.00
+            }
+        }
+    },
+    "saturation_targets": {
+        "Apodaca Centro": {
+            "rain": 2.59,
+            "no_rain": 2.00
+        },
+        "Carretera Nacional": {
+            "rain": 2.63,
+            "no_rain": 2.03
+        },
+        "Centro": {
+            "rain": 2.38,
+            "no_rain": 2.00
+        },
+        "Cumbres Poniente": {
+            "rain": 2.37,
+            "no_rain": 2.02
+        },
+        "Escobedo": {
+            "rain": 2.40,
+            "no_rain": 2.01
+        },
+        "Independencia": {
+            "rain": 2.46,
+            "no_rain": 2.00
+        },
+        "La Fe": {
+            "rain": 2.41,
+            "no_rain": 1.97
+        },
+        "MTY_Apodaca_Huinalá": {
+            "rain": 2.99,
+            "no_rain": 2.00
+        },
+        "MTY_Guadalupe": {
+            "rain": 2.36,
+            "no_rain": 1.99
+        },
+        "Mitras Centro": {
+            "rain": 2.30,
+            "no_rain": 2.02
+        },
+        "San Nicolás": {
+            "rain": 2.66,
+            "no_rain": 1.98
+        },
+        "San Pedro": {
+            "rain": 2.56,
+            "no_rain": 2.07
+        },
+        "Santa Catarina": {
+            "rain": 2.77,
+            "no_rain": 1.96
+        },
+        "Santiago": {
+            "rain": 3.01,
+            "no_rain": 1.98
+        }
+    }
+}

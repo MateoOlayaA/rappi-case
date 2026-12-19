@@ -384,6 +384,3 @@ TELEGRAM_CHAT_ID=id_del_grupo
 ```
 
 Con esta configuración, el agente podrá utilizar Telegram Bot API para enviar las notificaciones al grupo establecido.
-
-#   r a p p i - c a s e  
- 
